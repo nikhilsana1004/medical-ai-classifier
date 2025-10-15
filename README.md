@@ -5,17 +5,29 @@ HIPAA-compliant medical text classification system built with AWS Comprehend, fe
 🚀 Overview
 Medical Text → PII Redaction → Comprehend Moderation → Custom Classifier → Fairness Analysis → Lambda Processing
 
-Key Features
+🔑 Key Features
 
-🔒 HIPAA Compliance – Automatic PII detection & redaction (SSN, email, phone, credit card)
+🔒 HIPAA Compliance – Automatic PII redaction (SSN, email, phone, credit cards)
 
-🩺 Medical Classification – AWS Comprehend custom classifier trained on clinical text
+🩺 Medical Classification – Custom AWS Comprehend classifier trained on clinical text
 
 ⚖️ Fairness Metrics – Bias detection via Equal Opportunity Difference
 
-🧠 Explainable Results – Confidence scores & fairness visualization
+🧠 Explainability – Displays confidence scores & fairness metrics
 
-🛡️ Secure Frontend – Streamlit with HIPAA-aware sessions
+🛡️ Secure Frontend – Streamlit interface with HIPAA-aware session handling
+
+💡 Benefits & Use Cases
+
+🏥 Hospitals & Clinics – Classify medical transcriptions into specialties securely
+
+🧾 Health Insurance – Automate document triage for faster claim processing
+
+🔍 Healthcare Analytics – Evaluate model fairness across demographics
+
+🔬 AI Research – Benchmark responsible-AI performance on clinical text
+
+⚙️ Compliance Teams – Ensure HIPAA-safe NLP pipelines in production
 
 ⚙️ Setup
 git clone https://github.com/nikhilsana1004/medical-ai-classifier.git
@@ -56,7 +68,7 @@ Do not commit .env
 
 Use IAM roles & CloudTrail logging
 
-Follow HIPAA data retention rules
+Follow HIPAA-compliant data retention policies
 
 📄 License
 
